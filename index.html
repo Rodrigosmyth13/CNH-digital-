@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carteira Digital de Trânsito</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .cnh-container {
+            width: 350px;
+            background-color: #2e7d32; /* Verde característico */
+            border-radius: 15px;
+            padding: 20px;
+            color: white;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            border: 2px solid #1b5e20;
+        }
+
+        .header {
+            text-align: center;
+            border-bottom: 1px solid rgba(255,255,255,0.3);
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+
+        .header h1 {
+            font-size: 14px;
+            margin: 0;
+            text-transform: uppercase;
+        }
+
+        .main-content {
+            display: grid;
+            grid-template-columns: 100px 1fr;
+            gap: 15px;
+        }
+
+        .photo-placeholder {
+            width: 100px;
+            height: 130px;
+            background-color: #ddd;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+            font-size: 12px;
+            border: 2px solid #fff;
+        }
+
+        .info-field {
+            margin-bottom: 8px;
+        }
+
+        .label {
+            font-size: 9px;
+            text-transform: uppercase;
+            color: #c8e6c9;
+            display: block;
+        }
+
+        .value {
+            font-size: 13px;
+            font-weight: bold;
+            display: block;
+        }
+
+        .footer-info {
+            margin-top: 15px;
+            display: flex;
+            justify-content: space-between;
+            background: rgba(0,0,0,0.1);
+            padding: 10px;
+            border-radius: 8px;
+        }
+
+        .cat-box {
+            background: #fff;
+            color: #2e7d32;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="cnh-container">
+    <div class="header">
+        <h1>República Federativa do Brasil</h1>
+        <div style="font-size: 10px;">Carteira Nacional de Habilitação</div>
+    </div>
+
+    <div class="main-content">
+        <div class="photo-placeholder">
+            FOTO 3x4
+        </div>
+        
+        <div class="details">
+            <div class="info-field">
+                <span class="label">Nome Completo</span>
+                <span class="value">JOSE DA SILVA SAURO</span>
+            </div>
+            <div class="info-field">
+                <span class="label">Registro Nacional</span>
+                <span class="value">12345678910</span>
+            </div>
+            <div class="info-field">
+                <span class="label">Validade</span>
+                <span class="value">10/05/2030</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-info">
+        <div>
+            <span class="label">CPF</span>
+            <span class="value">000.000.000-00</span>
+        </div>
+        <div class="cat-box">
+            AB
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
